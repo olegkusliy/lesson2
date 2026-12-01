@@ -1,0 +1,38 @@
+public class Main {
+
+    public static void  main (String[] args) {
+
+        //задача 1
+        double sideA = 0.3;
+        double sideB = 0.4;
+        double sideC = 0.5;
+
+        double semiPerimeter = (sideA + sideB + sideC) / 2;
+
+
+        double triangleArea =Math.sqrt(semiPerimeter * (semiPerimeter - sideA) * (semiPerimeter - sideB) * (semiPerimeter - sideC));
+
+               System.out.println(triangleArea);
+
+
+               // задача 2
+        int applePrice = 2;
+        int purchaseQuantity = 3;
+        int totalPrice = applePrice * applePrice;
+
+        System.out.println(totalPrice + "$");
+
+
+        // задача 3
+        double gasPrice = 1.2;
+        double consumtionPerIOOKm = 8;
+        int reachedDistance = 120;
+
+        double totalCost = consumtionPerIOOKm / 100 * reachedDistance * gasPrice;
+
+        System.out.println(totalCost);
+
+    }
+
+
+}

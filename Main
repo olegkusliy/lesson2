@@ -1,0 +1,11 @@
+public class Main {
+    public Main() {
+    }
+
+    public static void main(String[] args) {
+        int cupPrice = 3;
+        int cupToOrder = 4;
+        int result = cupPrice * cupToOrder;
+        System.out.println(result);
+    }
+}
